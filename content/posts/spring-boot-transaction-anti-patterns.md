@@ -8,7 +8,7 @@ date: "2026-04-21T18:40:11+05:30"
 url: "/spring-boot-transaction-anti-patterns"
 toc: true
 categories: [Java, Architecture, Spring Boot]
-tags: [@Transactional, Java, Hibernate, Propagation, Spring Boot, transactions, Spring, Anti-Patterns, Best Practices, Isolation, JPA, Performance]
+tags: [Transactional, Java, Hibernate, Propagation, Spring Boot, transactions, Spring, Anti-Patterns, Best Practices, Isolation, JPA, Performance]
 ---
 
 
